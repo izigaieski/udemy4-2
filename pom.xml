@@ -118,7 +118,12 @@
 			<artifactId>spring-security-config</artifactId>
 			<version>7.1.0</version>
 		</dependency>
-	</dependencies>
+        <dependency>
+            <groupId>com.luv2code.springboot</groupId>
+            <artifactId>todos</artifactId>
+            <version>0.0.1-SNAPSHOT</version>
+        </dependency>
+    </dependencies>
 
 	<build>
 		<plugins>
